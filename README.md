@@ -18,7 +18,7 @@ From the repository root, `python -m sfu` is equivalent to `sfu`.
 
 ## Quick Start
 
-Train CIFAR-10/ResNet-18 at split 4, with 10 clients and the default Dirichlet
+Train CIFAR-10/ResNet-18 at split 2, with 10 clients and the default Dirichlet
 0.1 allocation. This produces Original, the common initialization, and three
 mode-matched Retrain checkpoints. The real-data training command downloads the
 dataset if it is missing. Training and evaluation must use the same data root.
