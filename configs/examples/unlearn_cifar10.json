@@ -1,0 +1,6 @@
+{
+  "arguments": ["unlearn", "--dataset", "cifar10", "--model", "resnet18",
+                "--distribution", "dirichlet_0.1", "--seed", "42",
+                "--methods", "Original", "Retrain", "Finetune", "SURE", "NoT",
+                "--modes", "client_only", "server_only", "joint"]
+}

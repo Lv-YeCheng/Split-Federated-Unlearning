@@ -1,0 +1,4 @@
+{
+  "arguments": ["train", "--dataset", "cifar10", "--model", "resnet18",
+                "--distribution", "dirichlet_0.1", "--split", "4", "--seed", "42"]
+}
