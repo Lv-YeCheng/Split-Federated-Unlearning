@@ -32,7 +32,7 @@ Alternatively, train only the Original and its initialization, then run
 unlearning without requesting Retrain:
 
 ```shell
-sfu train --dataset cifar10 --split 4 --original-only
+sfu train --dataset cifar10 --split 2 --original-only
 sfu unlearn --dataset cifar10 --methods SURE --modes client_only
 ```
 
