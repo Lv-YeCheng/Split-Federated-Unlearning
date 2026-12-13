@@ -4,6 +4,27 @@ A standalone research toolkit for SplitFedV1 training, endpoint-constrained
 federated unlearning, benchmark privacy evaluation, and model representation analysis.
 The example settings are editable; they are not a fixed paper reproduction protocol.
 
+## Paper and Appendix
+
+Jia Chen, Yecheng Lv, Xinrong Hu, Mingdi Huang, and Jun Bai.
+**Split Federated Unlearning.** arXiv preprint, 2026.
+
+- [Paper on arXiv](https://arxiv.org/abs/2610.36465)
+- [Supplementary material (Appendices A–C)](https://arxiv.org/pdf/2610.36465#page=10)
+
+The appendices contain additional experimental results, theoretical proofs,
+and details of the experimental settings and evaluation.
+
+## SFU Overview
+
+![Figure 1: split federated training, client-wise and class-wise unlearning, and the three update modes](docs/figures/figure-1-sfu-overview.png)
+
+*Figure 1 from the paper. It shows how SFU relates split federated training to
+unlearning requests and partition-specific updates.*
+
+For SURE's importance estimation, parameter perturbation, and recovery stages,
+see [Figure 2 in the paper](https://arxiv.org/pdf/2610.36465#page=5).
+
 ## Install
 
 Use a fresh Python environment. For GPU training, install a matched PyTorch and
@@ -70,6 +91,24 @@ python tests/smoke.py
 
 See [supported combinations and metrics](docs/usage.md) and
 [method provenance and release checks](docs/provenance.md).
+
+## Cite This Work
+
+If you use this toolkit or build on the SFU formulation or SURE method, please
+cite the following paper.
+
+```bibtex
+@misc{chen2026split,
+  title         = {Split Federated Unlearning},
+  author        = {Chen, Jia and Lv, Yecheng and Hu, Xinrong and Huang, Mingdi and Bai, Jun},
+  year          = {2026},
+  eprint        = {2610.36465},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.LG},
+  doi           = {10.48550/arXiv.2610.36465},
+  url           = {https://arxiv.org/abs/2610.36465}
+}
+```
 
 ## License
 
